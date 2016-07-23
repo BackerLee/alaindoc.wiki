@@ -39,7 +39,9 @@
 
     echo Done!
 4.Select the dir, right click, choose "Git Bash Here"
- ![My Unicorn](https://github.com/BackerLee/alaindoc/blob/master/gitbash.jpg?raw=true)
+
+![My Unicorn](https://github.com/BackerLee/alaindoc/blob/master/gitbash.jpg?raw=true)
+
 5.Type "chmod +x git-clone-all.sh" and Enter
 
 6.Type ". ./git-clone-all.sh YourAccount YourDir" and Enter, Your Account means your account to access the gerrit server, Your Dir is the dir you made at Step 2.
