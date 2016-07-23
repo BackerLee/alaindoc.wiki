@@ -37,7 +37,7 @@
     git clone ssh://$1@113.200.115.170:4100/SDN-O/WANVPN-New
     git clone ssh://$1@113.200.115.170:4100/SDN-O/puer
 
-    echo Done!`
+    echo Done!
 4.Select the dir, right click, choose "Git Bash Here"
 
 5.Type "chmod +x git-clone-all.sh" and Enter
