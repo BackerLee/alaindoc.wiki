@@ -38,6 +38,8 @@
     git clone ssh://$1@113.200.115.170:4100/SDN-O/puer
 
     echo Done!
+You also could get it from https://github.com/BackerLee/alaindoc/blob/master/git-clone-all.sh
+
 4.Select the dir, right click, choose "Git Bash Here"
 
 ![My Unicorn](https://github.com/BackerLee/alaindoc/blob/master/gitbash.jpg?raw=true)
